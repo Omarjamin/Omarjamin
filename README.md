@@ -24,7 +24,7 @@
 
 ---
 
-<h1 align="center">Hi 👋 I'm a Developer</h1>
+<h1 align="center">Hi 👋 I'm a Jamin</h1>
 
 ---
 
