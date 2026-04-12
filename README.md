@@ -1,68 +1,16 @@
-<div align="center">
-  <img height="140" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"/>
-</div>
+<h1><img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;This+is+Jamin....;Nice+to+meet+you!&size=30" size="30"></h1>
 
----
 
-<div align="center">
-  <a href="#">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-  </a>
-</div>
 
----
+[![github](https://img.shields.io/badge/Github-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Omarjamin)
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=yourusername"/>
-</div>
 
----
+I am a fresh graduate based in Sta. Maria, Bulacan, aspiring to become a skilled developer.
 
-<h1 align="center">Hi 👋 I'm a Jamin</h1>
+I am eager to learn, open to training, and committed to continuously improving my technical skills.  
+I enjoy building projects, exploring new technologies, and growing step by step in the field of software development.
 
----
+## 🔥 Tech Stack 🔥
+![](https://img.shields.io/badge/Javascript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white) ![](https://img.shields.io/badge/Express-000000?style=flat-square&logo=Express.js&logoColor=white) ![](https://img.shields.io/badge/Nodejs-339933?style=flat-square&logo=Node.js&logoColor=white) ![](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=Angular&logoColor=white) ![](https://img.shields.io/badge/Css-1572B6?style=flat-square&logo=CSS&logoColor=white) ![](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=Vite&logoColor=white) ![](https://img.shields.io/badge/Html5-E34F26?style=flat-square&logo=HTML5&logoColor=white) ![](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=Figma&logoColor=white) ![](https://img.shields.io/badge/Csharp-239120?style=flat-square&logo=C#&logoColor=white) ![](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=Linux&logoColor=white) ![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white) ![](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white) ![](https://img.shields.io/badge/Mongodb-47A248?style=flat-square&logo=MongoDB&logoColor=white) ![](https://img.shields.io/badge/Php-777BB4?style=flat-square&logo=PHP&logoColor=white) ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white) ![](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=Flask&logoColor=white) ![](https://img.shields.io/badge/Dotnet-512BD4?style=flat-square&logo=.NET&logoColor=white) ![](https://img.shields.io/badge/Mysql-4479A1?style=flat-square&logo=MySQL&logoColor=white) ![](https://img.shields.io/badge/Restapi-4A4A4A?style=flat-square&logo=REST API&logoColor=white)
 
-<h3>👨‍💻 About Me</h3>
-
-<p>
-📍 Based in <b>Sta. Maria, Bulacan</b><br><br>
-🔭 Currently building my portfolio<br>
-📚 Learning <b>React</b><br>
-🎧 I enjoy listening to music in my free time<br>
-</p>
-
----
-
-<h3>🛠 Tech Stack</h3>
-
-<div>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/>
-  <img src="https://skillicons.dev/icons?i=cpp,cs" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40"/>
-</div>
-
----
-
-<h3>🔥 GitHub Stats</h3>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Omarjamin&theme=dark"/>
-</div>
-
----
-
-<div align="center">
-  
-> Stay focused. Build patiently. Improve constantly.
-
-</div>
+<!-- Proudly created with Github Readme Maker ( https://github-readme-maker-pi.vercel.app/ ) -->
